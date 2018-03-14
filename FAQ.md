@@ -27,7 +27,7 @@ package.json with the following variables:
 } 
 ```
 For testing locally:
-<bot>/test/process.json:
+bot_dir/test/process.json:
 ```
 {
     "env": {
