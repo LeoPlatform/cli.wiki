@@ -1,8 +1,9 @@
-Welcome to the FAQ
+# Question:
+How do I use KMS encrypted environment variables?
 
-**Question**: # How do I use KMS encrypted environment variables.
+# Answer:
 
-**Answer**: # Create a package.json with the following variables
+Create a package.json with the following variables
 **static values**:
 ```
 {
